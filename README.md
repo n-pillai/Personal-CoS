@@ -26,7 +26,8 @@ A personalized AI system using Claude Projects that:
 
 ## Quick Navigation
 
-**Course Modules:**
+### Course Modules
+
 - [Module 0: Introduction](tutorial/00-introduction.md) (10 min)
 - [Module 1: Setup](tutorial/01-setup.md) (15 min)
 - [Module 2: Know Yourself](tutorial/02-know-yourself.md) (1-2 hours)
@@ -35,7 +36,8 @@ A personalized AI system using Claude Projects that:
 - [Module 5: Daily Practice](tutorial/05-daily-practice.md) (30 min to learn)
 - [Module 6: Iterate and Improve](tutorial/06-iterate.md) (ongoing)
 
-**Resources:**
+### Resources
+
 - [Quick Reference Guide](tutorial/QUICK-REFERENCE.md) - Flowcharts, cheat sheets, troubleshooting
 - [Templates](tutorial/templates/) - User Profile, Goals, Instructions
 
